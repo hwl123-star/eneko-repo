@@ -1,0 +1,32 @@
+Package: dev.traurige.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: love.litten.eneko
+Description: Live wallpapers for iOS
+Maintainer: Traurige <hello@traurige.dev>
+Author: Traurige <hello@traurige.dev>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.4
+Installed-Size: 400
+Filename: debs/dev.traurige.eneko_1.4_iphoneos-arm64.deb
+Size: 29412
+MD5sum: 5f8443d3c14f4aae25ca21afcfbbd111
+SHA256: 4de3760346d7c2baed4f200f38c60e1d2ae735406ec62b27ed3f45f9831f1eb1
+
+Package: dev.traurige.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: love.litten.eneko
+Description: Live wallpapers for iOS
+Maintainer: Traurige <hello@traurige.dev>
+Author: Traurige <hello@traurige.dev>
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.4
+Installed-Size: 400
+Filename: debs/dev.traurige.eneko_1.4_iphoneos-arm.deb
+Size: 31320
+MD5sum: ff8edfcc81d9bd6e11db6fdf29707228
+SHA256: 7ec2860deda2d50ccf86a826e1c546b6d9501ad8a5a4d9f520cb1c83e2b04ffc
+

@@ -1,0 +1,17 @@
+Origin: Eneko Repo
+Label: Eneko Repo
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Eneko live video wallpaper tweak for jailbroken iOS
+Date: Tue, 01 Dec 2026 05:58:27 UTC
+MD5Sum:
+ 8e1ae94ed0dfe7bf0ff321427cb687e8     1078 Packages
+ 317d51fc3c086cb6312c5f6494594e93      477 Packages.gz
+SHA1:
+ 97515b17894821d25be65b64536f7c8426da7d60     1078 Packages
+ 930449be728d1935b5bf349c00b9f80b1954d999      477 Packages.gz
+SHA256:
+ ef763f580cdf55deea749c12fb797c133eab06eb244da2929167363a695407f1     1078 Packages
+ 200c3e222c1397d7a9ab6eac954420c765bb8c4c9c651f295b41e16f4c70c399      477 Packages.gz
