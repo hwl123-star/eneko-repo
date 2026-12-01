@@ -1,8 +1,23 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eneko 越狱源</title><style>body{font-family:-apple-system,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h1{color:#c0392b}code{background:#f4f4f4;padding:2px 6px;border-radius:4px;word-break:break-all}.box{background:#f9f9f9;border-left:3px solid #c0392b;padding:12px 16px;margin:16px 0}</style></head>
-<body><h1>Eneko 越狱源</h1><p>Eneko 是一款 iOS 动态视频壁纸插件（支持 iOS 14+）。</p>
-<div class="box"><strong>在 Sileo 中添加本源：</strong> Sources → Edit/✚ → 输入源地址 → 搜索 <code>Eneko</code> → 安装</div>
-<p>本源同时提供 rootless（iphoneos-arm64）与 rootful（iphoneos-arm）两个版本，Sileo 会自动按你的越狱架构选择。</p>
-<p><strong>依赖：</strong>若提示缺少 <code>com.mrgcgamer.libgcuniversal</code>，请先添加 Havoc 源 <code>https://havoc.app</code> 安装该依赖。</p>
-<hr><p style="color:#888;font-size:13px">本源仅托管开源项目 Eneko（GPLv3）的官方编译包，未做任何修改。插件来自 <a href="https://github.com/kissalexandra/Eneko">kissalexandra/Eneko</a>。</p></body></html>
+<title>越狱插件源 · Eneko & Visualyzer</title><style>body{font-family:-apple-system,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h1{color:#c0392b}h2{color:#333;border-bottom:1px solid #eee;padding-bottom:6px}code{background:#f4f4f4;padding:2px 6px;border-radius:4px;word-break:break-all}.box{background:#f9f9f9;border-left:3px solid #c0392b;padding:12px 16px;margin:16px 0}li{margin:6px 0}</style></head>
+<body><h1>越狱插件源</h1>
+<div class="box"><strong>在 Sileo 中添加本源：</strong> Sources → Edit/✚ → 输入下方源地址 → 搜索插件名 → 安装<br>
+源地址：<code>https://hwl123-star.github.io/eneko-repo</code></div>
+
+<h2>Visualyzer（状态栏音频可视化）</h2>
+<ul>
+<li>包名 <code>com.xyaman.visualyzer</code> v0.3.2（rootless / iphoneos-arm64）</li>
+<li>已内置全部依赖：libsona、libkuro、AudioSnapshotServer、ws.hbang.common、libGCUniversal</li>
+<li>基础依赖 <code>mobilesubstrate</code> / <code>preferenceloader</code> 由越狱底座（ElleKit）提供，palera1n/Dopamine 已自带</li>
+<li>装完 Respring，进 设置 → Visualyzer 配置</li>
+</ul>
+
+<h2>Eneko（动态视频壁纸）</h2>
+<ul>
+<li>包名 <code>dev.traurige.eneko</code> v1.4，提供 rootless 与 rootful 两版</li>
+<li>依赖 <code>com.mrgcgamer.libgcuniversal</code> 已内置；若提示缺依赖可加 Havoc 源 <code>https://havoc.app</code></li>
+</ul>
+
+<p style="font-size:13px;color:#666">本源仅托管开源插件的官方/社区编译包，未做修改。Visualyzer 来自 <a href="https://github.com/xyaman/visualyzer">xyaman/visualyzer</a>（rootless 编译 by ghh-jb），Eneko 来自 <a href="https://github.com/kissalexandra/Eneko">kissalexandra/Eneko</a>。均为 GPL/MIT 开源。</p>
+</body></html>

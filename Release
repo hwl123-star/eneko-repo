@@ -4,14 +4,14 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Description: Eneko live video wallpaper tweak for jailbroken iOS
-Date: Tue, 01 Dec 2026 05:58:27 UTC
+Description: Eneko & Visualyzer jail tweaks for jailbroken iOS
+Date: Tue, 01 Dec 2026 13:43:26 UTC
 MD5Sum:
- 8e1ae94ed0dfe7bf0ff321427cb687e8     1078 Packages
- 317d51fc3c086cb6312c5f6494594e93      477 Packages.gz
+ b461a8c464c127f50dc647356ec9722f     5346 Packages
+ dd6079ca3fe2f347548b5e88676642bf     1775 Packages.gz
 SHA1:
- 97515b17894821d25be65b64536f7c8426da7d60     1078 Packages
- 930449be728d1935b5bf349c00b9f80b1954d999      477 Packages.gz
+ bfcb3f7525cf7c86ba0b121bd04900b25185ca51     5346 Packages
+ 9945db382e54579fc491170e03aad234679c7829     1775 Packages.gz
 SHA256:
- ef763f580cdf55deea749c12fb797c133eab06eb244da2929167363a695407f1     1078 Packages
- 200c3e222c1397d7a9ab6eac954420c765bb8c4c9c651f295b41e16f4c70c399      477 Packages.gz
+ 9df8f7e2c3e250020e8b5497267ec84d4eb04d3df005fba7c60c8b51096cad95     5346 Packages
+ 911302ea59ba568d20e458cf735506b51f629b5d573020cf01a0ae5f8f52466d     1775 Packages.gz

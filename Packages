@@ -1,18 +1,93 @@
-Package: dev.traurige.eneko
-Name: Eneko
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
-Conflicts: love.litten.eneko
-Description: Live wallpapers for iOS
-Maintainer: Traurige <hello@traurige.dev>
-Author: Traurige <hello@traurige.dev>
-Section: Tweaks
+Package: com.mrgcgamer.libgcuniversal
+Name: LibGcUniversal
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker
+Description: An awesome library of some sort!!
+Maintainer: MrGcGamer
+Author: MrGcGamer
+Section: Development
+Tag: role::developer
 Architecture: iphoneos-arm64
-Version: 1.4
-Installed-Size: 400
-Filename: debs/dev.traurige.eneko_1.4_iphoneos-arm64.deb
-Size: 29412
-MD5sum: 5f8443d3c14f4aae25ca21afcfbbd111
-SHA256: 4de3760346d7c2baed4f200f38c60e1d2ae735406ec62b27ed3f45f9831f1eb1
+Version: 1.7.0
+Installed-Size: 380
+Filename: debs/com.mrgcgamer.libgcuniversal_1.7.0_iphoneos-arm64.deb
+Size: 54510
+MD5sum: 58a32a3d0689abb8e4622dedb3f38ccb
+SHA256: a1fdb8d5e5062f26113c90c6514ab16585507df8af0c3db00b55e4f51fafaa16
+
+Package: com.ryannair05.audiosnapshotserver
+Name: AudioSnapshotServer
+Version: 2.1.2
+Section: Development
+Architecture: iphoneos-arm64
+Provides: io.ominousness.ass, me.conorthedev.audiosnapshotserver
+Replaces: io.ominousness.ass, me.conorthedev.audiosnapshotserver
+Author: Ryan Nair and Nepeta <ryannairtweaks@gmail.com>
+Maintainer: Ryan Nair <ryannairtweaks@gmail.com>
+Description: A modified iOS mediaserverd hook to serve snapshots of current audio buffer via TCP/IP
+Icon: https://chariz.com/cdn/icon/audiosnapshotserver/icon@3x.png
+Depiction: https://chariz.com/get/audiosnapshotserver
+Tag: role::developer, compatible_min::ios12.0
+Installed-Size: 168
+Filename: debs/com.ryannair05.audiosnapshotserver_2.1.2_iphoneos-arm64.deb
+Size: 5224
+MD5sum: 851d35ebee54d5af61763912eefb165e
+SHA256: 6406c6aa37121766c1c8426575acd768490461f1039df11daa6845655d3af6d2
+
+Package: com.xyaman.libkuro
+Name: libKuro
+Description: Very simple image library.
+Maintainer: Diego Barría
+Author: Diego Barría
+Section: System
+Tag: role::developer
+Depiction: https://repo.xyaman.xyz/depictions/index.html?p=libkuro
+SileoDepiction: https://repo.xyaman.xyz/depictions/libkuro/depiction.json
+Icon: https://repo.xyaman.xyz/depictions/libkuro/assets/icon.png
+Architecture: iphoneos-arm64
+Version: 0.0.3-1+debug
+Installed-Size: 172
+Filename: debs/com.xyaman.libkuro_0.0.3-1+debug_iphoneos-arm64.deb
+Size: 7516
+MD5sum: 3485752b88edc535a4e2076db2ca271b
+SHA256: 1bb5b32eaf577c73bcac09f42283700998ef4b10cafc75f6a043d42cf57649de
+
+Package: com.xyaman.libsona
+Name: libSona
+Depends: mobilesubstrate, com.ryannair05.audiosnapshotserver
+Description: Simple audio visualizer library.
+Maintainer: Xyaman
+Author: Xyaman
+Section: System
+Tag: role::developer
+Depiction: https://repo.xyaman.xyz/depictions/index.html?p=libsona
+SileoDepiction: https://repo.xyaman.xyz/depictions/libsona/depiction.json
+Icon: https://repo.xyaman.xyz/depictions/libsona/assets/icon.png
+Architecture: iphoneos-arm64
+Version: 0.1.2-1+debug
+Installed-Size: 288
+Filename: debs/com.xyaman.libsona_0.1.2-1+debug_iphoneos-arm64.deb
+Size: 28676
+MD5sum: 8eb374bd2a22ce1236da17b64f71c91b
+SHA256: 8aef12dfa48d1e034db6d4724a6031c0edbed140562efd111078ded771e9d3fe
+
+Package: com.xyaman.visualyzer
+Name: Visualyzer
+Description: Simple status bar audio visualizer.
+Maintainer: Xyaman
+Author: Xyaman
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, com.ryannair05.audiosnapshotserver, ws.hbang.common (>= 1.16), com.xyaman.libsona (>= 0.1.0), com.xyaman.libkuro, com.mrgcgamer.libgcuniversal
+Depiction: https://repo.xyaman.xyz/depictions/index.html?p=visualyzer
+SileoDepiction: https://repo.xyaman.xyz/depictions/visualyzer/depiction.json
+Icon: https://repo.xyaman.xyz/depictions/visualyzer/assets/icon.png
+Architecture: iphoneos-arm64
+Version: 0.3.2-1+debug
+Installed-Size: 476
+Filename: debs/com.xyaman.visualyzer_0.3.2-1+debug_iphoneos-arm64.deb
+Size: 39532
+MD5sum: 3bbe94976c941c65a70a8684b671be09
+SHA256: 4bad07933841297696cf9166b92589827daff1b0b8eed510f7d1d41bfa4b37b3
 
 Package: dev.traurige.eneko
 Name: Eneko
@@ -29,4 +104,39 @@ Filename: debs/dev.traurige.eneko_1.4_iphoneos-arm.deb
 Size: 31320
 MD5sum: ff8edfcc81d9bd6e11db6fdf29707228
 SHA256: 7ec2860deda2d50ccf86a826e1c546b6d9501ad8a5a4d9f520cb1c83e2b04ffc
+
+Package: dev.traurige.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: love.litten.eneko
+Description: Live wallpapers for iOS
+Maintainer: Traurige <hello@traurige.dev>
+Author: Traurige <hello@traurige.dev>
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.4
+Installed-Size: 400
+Filename: debs/dev.traurige.eneko_1.4_iphoneos-arm64.deb
+Size: 29412
+MD5sum: 5f8443d3c14f4aae25ca21afcfbbd111
+SHA256: 4de3760346d7c2baed4f200f38c60e1d2ae735406ec62b27ed3f45f9831f1eb1
+
+Package: ws.hbang.common
+Name: Cephei Tweak Support
+Depends: firmware (>= 15.0)
+Description: Support library for tweaks
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Development
+Icon: https://img.chariz.cloud/icon/cephei/icon@3x.png
+Depiction: https://chariz.com/get/cephei
+Support: https://hashbang.productions/support/
+Tag: role::developer, compatible_min::ios15.0
+Architecture: iphoneos-arm64
+Version: 2.0
+Installed-Size: 3132
+Filename: debs/ws.hbang.common_2.0_iphoneos-arm64.deb
+Size: 198906
+MD5sum: b41babea6af14166166ac70da0d472bb
+SHA256: 67338fa3f52951d5cbb900e8582e15dfff5964104bf627643bfe3901cda69652
 
